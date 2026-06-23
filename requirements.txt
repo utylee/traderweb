@@ -1,6 +1,6 @@
 greenlet==0.4.16
 jedi==0.17.2
-msgpack==1.0.0
+msgpack==1.2.1
 parso==0.7.1
 pynvim==0.4.1
 PyQt5==5.15.1
